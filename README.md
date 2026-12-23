@@ -38,4 +38,5 @@ java -cp out LabTests
 
 ## 4. AI use
 
-OpenAI ChatGPT (Codex) wrote the five Java files using the assignment requirements and the previous test helper. It also ran the demo and tests, prepared the UML diagram and output screenshots, and wrote this README. No IDE code completion was used.
+chatGPT helped me with understand certain functions and generally helped me improve my explanations
+it wrote this README.md file, UML diagram was made by me, all Java files were written manually (with indirect help from AI, such as explaining certain parts, but never writing the code for me)
